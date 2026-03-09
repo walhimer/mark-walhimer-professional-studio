@@ -1,0 +1,10 @@
+{
+  "name": "mark-walhimer-professional-studio",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node build.js $BRANCH"
+  },
+  "devDependencies": {
+    "fs-extra": "^11.1.0"
+  }
+}
